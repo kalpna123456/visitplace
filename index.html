@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Lasbela & Uthal - Travel Guide</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Hero Header -->
+    <header class="hero">
+        <div class="hero-content">
+            <span class="badge">DISCOVER BALOCHISTAN</span>
+            <h1>Explore Uthal & Lasbela</h1>
+            <p>Kharrari ke thande paani se lekar Hingol ke sahilon tak — apni agli trip plan karein.</p>
+            
+            <!-- Search Bar -->
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Jagah ka naam likhein (jaise: Kharrari, Tubko, Sapat)...">
+            </div>
+        </div>
+    </header>
+
+    <!-- Category Filters -->
+    <section class="filters">
+        <button class="filter-btn active" data-category="all">Sab Jaghein</button>
+        <button class="filter-btn" data-category="local">Uthal Local & Family</button>
+        <button class="filter-btn" data-category="adventure">Waterfalls & Adventure</button>
+        <button class="filter-btn" data-category="coastal">Coastal & Historical</button>
+    </section>
+
+    <!-- Places Grid -->
+    <main class="container">
+        <div class="places-grid" id="places-grid">
+            <!-- Cards JavaScript se yahan aayenge -->
+        </div>
+    </main>
+
+    <!-- Detail Modal Popup -->
+    <div class="modal" id="place-modal">
+        <div class="modal-content">
+            <span class="close-btn" id="close-modal">&times;</span>
+            <img id="modal-img" src="" alt="Place Image">
+            <div class="modal-body">
+                <span class="modal-tag" id="modal-tag">Category</span>
+                <h2 id="modal-title">Place Name</h2>
+                <p class="modal-location" id="modal-location">📍 Location</p>
+                <p class="modal-desc" id="modal-desc">Description here...</p>
+                <div class="travel-tip">
+                    <strong>💡 Travel Tip:</strong>
+                    <span id="modal-tip">Tip here...</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+
+    <footer>
+        <p>© 2026 Explore Lasbela Travel Guide | Built with HTML, CSS & JS</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
